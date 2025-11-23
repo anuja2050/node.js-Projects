@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-['helvetica_now_display']">
+   <nav class="w-full fixed top-0 left-0 px-8 py-4 flex items-center justify-between bg-white shadow-lg z-50">
+    <!-- Logo -->
+    <div class="flex items-center gap-2">
+        <i class="ri-store-3-line text-3xl text-blue-600"></i>
+        <h3 class="text-2xl font-bold tracking-wide">
+            <span class="text-blue-600">S</span>catch
+        </h3>
+    </div>
+
+    <!-- Navigation Links -->
+     <% var isLoggedIn=typeof isLoggedIn !== "undefined"? isLoggedIn : true %>
+     <% if(isLoggedIn){%>
+        <div class="flex items-center gap-8 text-lg">
+        <a href="/" class="hover:text-blue-600 transition">Home</a>
+        <a href="/shop" class="hover:text-blue-600 transition">Shop</a>
+        <a href="/cart" class="hover:text-blue-600 transition"><i class="ri-shopping-cart-line cursor-pointer hover:text-blue-600 transition"></i></a>
+        
+        <a href="/users/logout" class="hover:text-red-500 transition">Logout</a>
+    </div>
+    <%}%>
+    
+
+    <!-- Icons Section -->
+    <div class="flex items-center gap-5 text-2xl">
+        <a href="/ownerpanel" class="hover:text-blue-600 transition"><i class="ri-user-3-line cursor-pointer hover:text-blue-600 transition"></i></a>
+        <i class="ri-search-line cursor-pointer hover:text-blue-600 transition"></i>
+        <i class="ri-shopping-cart-line cursor-pointer hover:text-blue-600 transition"></i>
+       
+    </div>
+</nav>

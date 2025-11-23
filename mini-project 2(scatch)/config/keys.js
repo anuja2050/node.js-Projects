@@ -1,0 +1,5 @@
+{
+    JWT_KEY:process.env.JWT_KEY;
+    EXRESS_SESSION_SECRET:process.env.EXRESS_SESSION_SECRET;
+
+}
